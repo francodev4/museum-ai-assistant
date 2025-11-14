@@ -1,0 +1,30 @@
+/* RENOMMER: stylyes.css → styles.css */
+
+.root {
+  -fx-font-family: "Arial", "Helvetica", sans-serif;
+}
+
+.tab-pane .tab {
+  -fx-background-color: #f0f0f0;
+  -fx-border-color: #ccc;
+}
+
+.tab-pane .tab:selected {
+  -fx-background-color: #4caf50;
+  -fx-text-fill: white;
+}
+
+.button {
+  -fx-cursor: hand;
+  -fx-border-radius: 5px;
+  -fx-background-radius: 5px;
+}
+
+.button:hover {
+  -fx-opacity: 0.8;
+}
+
+.text-area {
+  -fx-border-color: #ddd;
+  -fx-border-radius: 5px;
+}
